@@ -1,16 +1,31 @@
-# React + Vite
+# 📚 Lumina – Book Entry & Tasks
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive book management application built with **React**, **Vite**, and **Tailwind CSS**. Lumina helps users organize their reading journey by adding books, tracking their current reading progress, managing reading tasks, and viewing recently added books.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live Website:** [Click Here](https://your-website.surge.sh)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 📖 Add new books through an intuitive form
+- 📚 View your current reading progress
+- ✅ Create, complete, and delete reading tasks
+- 📑 Browse recently added books
+- 📱 Fully responsive design for desktop, tablet, and mobile
+- 🍔 Mobile-friendly sidebar with hamburger navigation
+- ⚡ Fast performance powered by React and Vite
+- 🎨 Clean and modern UI built with Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript (ES6+)
+- Tailwind CSS
+- HTML5
+- CSS3
