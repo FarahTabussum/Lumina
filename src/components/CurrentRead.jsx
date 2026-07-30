@@ -32,7 +32,7 @@ function CurrentRead() {
           {/* Progress */}
           <div className="mt-4">
             <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
-              <div className="h-full w-[45%] bg-orange-500 rounded-full"></div>
+              <div className=" w-[45%] bg-orange-500 rounded-full"></div>
             </div>
 
             <div className="flex justify-between mt-2 text-sm text-gray-500">

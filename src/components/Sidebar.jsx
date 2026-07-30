@@ -31,7 +31,10 @@ function Sidebar({ isSidebarOpen, setIsSidebarOpen }) {
           ${isSidebarOpen ? "translate-x-0" : "-translate-x-full"}
           lg:translate-x-0
           lg:static
-          lg:w-1/4
+          lg:left-0
+          lg:top-0
+          lg:h-screen
+          lg:w-72
         `}
       >
         {/* Close Button */}

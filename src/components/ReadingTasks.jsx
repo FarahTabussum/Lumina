@@ -50,7 +50,7 @@ function ReadingTasks() {
   };
 
   return (
-    <div className="bg-white rounded-2xl shadow p-6">
+    <div className="bg-white rounded-2xl shadow p-6 flex flex-col h-[290px]">
       {/* Header */}
       <div className="flex items-center gap-3 mb-5">
         <img src={taskIcon} alt="Tasks" className="w-5 h-5" />
@@ -81,7 +81,7 @@ function ReadingTasks() {
       </div>
 
       {/* Task List */}
-      <ul className="space-y-4">
+      <ul className="space-y-4 overflow-y-auto flex-1 pr-2">
         {tasks.map((task) => (
           <li key={task.id} className="flex items-center justify-between">
             <div className="flex items-center gap-3 flex-1">

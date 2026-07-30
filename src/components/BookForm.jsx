@@ -12,7 +12,7 @@ function BookForm() {
   const [showGenreMenu, setShowGenreMenu] = useState(false);
 
   return (
-    <div className="bg-white rounded-2xl shadow p-6">
+    <div className="bg-white rounded-2xl shadow p-6 flex flex-col w-full h-full">
       {/* Header */}
       <div className="flex items-center gap-3 mb-6">
         <img src={plusIcon} alt="Add Book" className="w-6 h-6" />
